@@ -1,0 +1,6 @@
+print("Welcome to Tip Calculator!")
+Bill = int(input("Enter Your Bill:"))
+T = int(input("Enter how much tip You want to give:"))
+Per = int(input("How Many Persons to split the bill:"))
+Tip = round((Bill * T/100)/Per,2)
+print(f"Each person should pay:{Tip}")
